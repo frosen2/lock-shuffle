@@ -23,6 +23,12 @@
             </intent-filter>
         </activity>
 
+        <activity
+            android:name=".AdjustActivity"
+            android:exported="false"
+            android:label="Adjust photo"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+
         <!-- Runs quietly in the background and swaps the lock screen each time the screen turns off. -->
         <service
             android:name=".ShuffleService"

@@ -17,16 +17,19 @@ It swaps the photo when the screen turns off, so the new one is already there wh
 
 1. Open **Lock Shuffle** and tap **Add photos**. Pick as many photos as you like from your gallery.
    (The app keeps its own copies, so deleting them from your gallery later is fine.)
-2. Tap **Turn on**.
-3. Tap **Keep it running (battery setting)** and choose **Allow**, so Motorola's battery saver doesn't stop it.
-4. Lock your phone and turn it on again: you'll see a new photo each time.
+2. Tap any photo to adjust it: pinch to zoom and drag to move it inside the box (the box is your lock screen,
+   with a faint clock as a guide). Tap **Save**. Photos you don't adjust are centered to fill the screen.
+3. Tap **Turn on**.
+4. Tap **Battery** at the bottom and choose **Allow**, so Motorola's battery saver doesn't stop it.
+5. Lock your phone and turn it on again: you'll see a new photo each time.
 
 A small silent notification ("Lock Shuffle is on") stays while it's running, because Android requires one
 for apps that work in the background. Long-press it to turn that notification off; the app keeps working.
 
 ## Notes
-- Photos are chosen at random, never the same one twice in a row. Tap **Add photos** again any time to add
-  more; **Remove all photos** starts over (your gallery isn't touched).
+- Photos are shuffled: every photo shows once in random order, then it reshuffles (never the same one twice
+  in a row). New photos join the current shuffle. **Remove** (inside a photo) or **Remove all** never touch
+  your gallery.
 - Only the lock screen changes; your Home screen wallpaper stays the same.
 - If it stops after a while, open the app and check that it says "On". Also check
   **Settings → Apps → Lock Shuffle → App battery usage → Unrestricted**.
